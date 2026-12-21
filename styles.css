@@ -1481,3 +1481,25 @@ form .btn2:disabled{
         grid-column: 1 / -1;
     }
 }
+
+/* tabs as pills, so they read as buttons */
+.tab-titles{ gap: 10px; }
+.tab-links{
+    padding: 9px 20px;
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 999px;
+    color: var(--muted);
+    transition: color 0.3s, border-color 0.3s, background 0.3s;
+}
+.tab-links::after{ display: none; }
+.tab-links:hover{ color: var(--accent); border-color: var(--accent); }
+.tab-links.active-link,
+.tab-links.active-link:hover{ color: #fff; background: var(--btn); border-color: var(--btn); }
+.light-mode .tab-links{ border-color: rgba(20,33,61,0.18); color: #4f5664; }
+.light-mode .tab-links:hover{ color: var(--accent); border-color: var(--accent); }
+.light-mode .tab-links.active-link,
+.light-mode .tab-links.active-link:hover{ color: #fff; background: #14213d; border-color: #14213d; }
+@media (max-width: 600px){
+    .tab-titles{ gap: 8px; }
+    .tab-links{ padding: 7px 14px; font-size: 15px; }
+}

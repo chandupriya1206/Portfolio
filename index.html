@@ -22,7 +22,7 @@
     <link rel="icon" type="image/png" href="images/favicon.png?v=3">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=3">
     <!-- bump ?v= whenever styles.css changes, so browsers fetch the new file -->
-    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-22f">
+    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-22g">
     <script>
         // apply the saved theme before the page draws (light by default, dark if the visitor chose it)
         try { if (localStorage.getItem('theme') !== 'dark') document.documentElement.classList.add('light-mode'); } catch (e) {}
@@ -123,14 +123,14 @@
                         end to end: experiment platforms, hardware integration, data pipelines and deep-learning models.
                     </p>
                     <div class="tab-titles" role="tablist">
-                        <button type="button" class="tab-links active-link" onclick="opentab('skills', this)">Skills</button>
-                        <button type="button" class="tab-links" onclick="opentab('experience', this)">Experience</button>
+                        <button type="button" class="tab-links" onclick="opentab('skills', this)">Skills</button>
+                        <button type="button" class="tab-links active-link" onclick="opentab('experience', this)">Experience</button>
                         <button type="button" class="tab-links" onclick="opentab('education', this)">Education</button>
                         <button type="button" class="tab-links" onclick="opentab('certification', this)">Certification</button>
                         <button type="button" class="tab-links" onclick="opentab('other', this)">Other</button>
                     </div>
                     <!-- skills section -->
-                    <div class="tab-contents active-tab" id="skills">
+                    <div class="tab-contents" id="skills">
                         <ul>
                             <li><span>Python (Advanced)</span><br> Async/await, threading, Playwright, Flask, automation scripts</li>
                             <li><span>Computer Science Fundamentals</span><br> Data structures and algorithms, object-oriented programming (C++), database systems, operating systems, system design</li>
@@ -147,7 +147,7 @@
                         </ul>
                     </div>
                     <!-- Experince -->
-                    <div class="tab-contents" id="experience">
+                    <div class="tab-contents active-tab" id="experience">
                         <ul>
                             <li><span>Graduate Teaching Assistant, Singapore Institute of Technology (Sep 2025 – Present)</span><br>
                                 Teaching assistant for Cybersecurity Fundamentals, Web Systems and Technologies,
@@ -159,7 +159,7 @@
                             <li><span>Graduate Trainee Engineer (R&D), Chetak Technology Ltd (Jul 2024 – Aug 2024)</span><br>
                                 Training programme in Pune, India, covering two-, three- and four-wheeler manufacturing: chassis production, end-of-line testing, and how the vehicles' electronic components, sensors and control systems work together.
                             </li>
-                            <li><span>Full Stack Intern, IQUED (Jun 2023 – Aug 2023)</span><br>
+                            <li><span>Full Stack Intern, <a href="https://www.iquedlearning.com/" class="ext-link" target="_blank" rel="noopener">IQUED</a> (Jun 2023 – Aug 2023)</span><br>
                                 Built the IQUED EdTech website in a cross-functional team, using HTML, CSS, Bootstrap and
                                 JavaScript for the front end, Node.js and Express.js for the back end, and Git for version control.
                             </li>
@@ -192,9 +192,10 @@
                     <!-- certification -->
                     <div class="tab-contents" id="certification">
                         <ul>
-                            <li><span>Learn Digital Signal Processing: From Basics to Advance</span></li>
-                            <li><span>Fundamentals of Deep Learning</span></li>
-                            <li><span>The Joy of Computing Using Python</span></li>
+                            <li><span>Fundamentals of Deep Learning</span><br> NVIDIA Deep Learning Institute, August 2026</li>
+                            <li><span>Machine Learning A-Z: AI, Python &amp; R</span><br> Udemy, July 2024, 43 hours, <a href="https://ude.my/UC-db1d8f9b-d49a-4a60-8aed-fd5b44626e6a" class="ext-link" target="_blank" rel="noopener">view certificate</a></li>
+                            <li><span>Learn Digital Signal Processing: From Basics to Advance</span><br> Udemy, July 2024, 24 hours, <a href="https://ude.my/UC-bd891e43-081b-4d24-a2f4-fd4fe2681c5f" class="ext-link" target="_blank" rel="noopener">view certificate</a></li>
+                            <li><span>The Joy of Computing Using Python</span><br> NPTEL, IIT Madras, Jan – Apr 2024, 12 weeks, Elite + Silver (83%)</li>
                         </ul>
                     </div>
                     <!-- Other section -->
