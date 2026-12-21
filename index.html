@@ -12,20 +12,20 @@
     <meta property="og:description" content="Doctor of Engineering (DEng) researcher at Singapore Institute of Technology working on neuromarketing, brain-computer interfaces, signal processing, and AI.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://chandupriya1206.github.io/Portfolio/">
-    <meta property="og:image" content="https://chandupriya1206.github.io/Portfolio/images/nom1-transformed%20cropped.png">
+    <meta property="og:image" content="https://chandupriya1206.github.io/Portfolio/images/profile-photo.jpg">
     <meta property="og:image:alt" content="Photo of Chandu Priya Matavalam">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Chandu Priya Matavalam | Doctoral Researcher — Neuromarketing, BCI & AI">
     <meta name="twitter:description" content="Doctor of Engineering (DEng) researcher in neuromarketing, brain-computer interfaces and AI at Singapore Institute of Technology.">
-    <meta name="twitter:image" content="https://chandupriya1206.github.io/Portfolio/images/nom1-transformed%20cropped.png">
+    <meta name="twitter:image" content="https://chandupriya1206.github.io/Portfolio/images/profile-photo.jpg">
     <link rel="canonical" href="https://chandupriya1206.github.io/Portfolio/">
-    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=3">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=3">
     <!-- bump ?v= whenever styles.css changes, so browsers fetch the new file -->
-    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-21l">
+    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-22f">
     <script>
-        // apply the saved theme before the page draws (no dark flash for light-mode visitors)
-        try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-mode'); } catch (e) {}
+        // apply the saved theme before the page draws (light by default, dark if the visitor chose it)
+        try { if (localStorage.getItem('theme') !== 'dark') document.documentElement.classList.add('light-mode'); } catch (e) {}
         document.documentElement.classList.add('js');
     </script>
     <script src="https://kit.fontawesome.com/3afe15579e.js" crossorigin="anonymous"></script>
@@ -34,8 +34,8 @@
 <body>
     <nav id="navbar">
         <a href="#header" class="brand">
-            <img src="images/logo-cpm-white.png" class="logo logo-on-dark" alt="" width="146" height="128">
-            <img src="images/logo-cpm-navy.png" class="logo logo-on-light" alt="" width="146" height="128">
+            <img src="images/logo-cpm-white.png?v=2" class="logo logo-on-dark" alt="" width="146" height="128">
+            <img src="images/logo-cpm-navy.png?v=2" class="logo logo-on-light" alt="" width="146" height="128">
             <span class="brand-name">Chandu Priya Matavalam</span>
         </a>
         <ul id="sidemenu" aria-label="Main menu">
@@ -68,11 +68,12 @@
                     brain signals (EEG).
                 </p>
                 <ul class="hero-tags hero-anim" style="--d:4" aria-label="Focus areas">
+                    <li>Data Science</li>
+                    <li>Brain-Computer Interface</li>
                     <li>Machine Learning</li>
                     <li>Deep Learning</li>
-                    <li>Applied AI</li>
-                    <li>Data Science</li>
                     <li>Consumer Behaviour</li>
+                    <li>Neuromarketing</li>
                 </ul>
                 <div class="hero-actions hero-anim" style="--d:5">
                     <a href="#projects" class="btn btn2">See my work</a>
@@ -86,7 +87,7 @@
             </div>
             <div class="hero-photo hero-anim" style="--d:2">
                 <div class="photo-frame">
-                    <img src="images/nom1-transformed cropped.png" alt="Photo of Chandu Priya Matavalam" width="632" height="729">
+                    <img src="images/profile-photo.jpg" alt="Photo of Chandu Priya Matavalam" width="640" height="640">
                 </div>
             </div>
         </div>
@@ -103,22 +104,23 @@
                 <div class="about-col-1">
                     <ul class="facts">
                         <li class="reveal" style="--i:0"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><small>Based in</small>Singapore</span></li>
-                        <li class="reveal" style="--i:1"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><small>Doctor of Engineering (DEng), PhD-level, 2024 – 2028</small>Singapore Institute of Technology</span></li>
-                        <li class="reveal" style="--i:2"><i class="fa-solid fa-building" aria-hidden="true"></i><span><small>Industrial doctorate partner</small>Mashwire</span></li>
-                        <li class="reveal" style="--i:3"><i class="fa-solid fa-microchip" aria-hidden="true"></i><span><small>B.Tech, Electronics &amp; Communication</small>NIT Calicut</span></li>
+                        <li class="reveal" style="--i:1"><img src="images/sit-logo.png" class="fact-logo" alt="" width="42" height="42"><span><small>Doctor of Engineering (DEng), PhD-level, 2024 – 2028</small><a href="https://www.singaporetech.edu.sg/" class="ext-link" target="_blank" rel="noopener">Singapore Institute of Technology</a></span></li>
+                        <li class="reveal" style="--i:2"><img src="images/mashwire-logo.png" class="fact-logo" alt="" width="42" height="42"><span><small>Industrial doctorate partner</small><a href="https://www.mashwire.com.sg/" class="ext-link" target="_blank" rel="noopener">Mashwire</a></span></li>
+                        <li class="reveal" style="--i:3"><img src="images/nitc-logo.svg" class="fact-logo" alt="" width="42" height="42"><span><small>Bachelor of Technology, Electronics and Communication</small><a href="https://nitc.ac.in/" class="ext-link" target="_blank" rel="noopener">NIT Calicut</a></span></li>
                     </ul>
                 </div>
                 <div class="about-col-2 reveal">
                     <p class="about-lead">
                         I'm a doctoral researcher at the Singapore Institute of Technology, pursuing a Doctor of Engineering
-                        (DEng) in neuromarketing as an industrial doctorate with Mashwire. My work uses brain-computer interface tools — EEG and
-                        eye tracking — together with signal processing and machine learning to understand how people
-                        respond to products, and to predict consumer traits from neural signals.
+                        (DEng) in neuromarketing as an industrial doctorate with Mashwire. My work combines brain-computer interfaces (EEG)
+                        and eye tracking with signal processing, machine learning and deep learning to analyse and predict
+                        consumer decision-making. This includes how people respond to marketing campaigns, which parts of an
+                        advertisement influence their final decision, how they evaluate products and decide whether to buy,
+                        and how individual traits shape those decisions.
                     </p>
                     <p>
-                        Before my doctorate, I studied Electronics &amp; Communication Engineering at NIT Calicut and worked
-                        across R&amp;D and full-stack web development. I enjoy building the whole research pipeline:
-                        experiment platforms, hardware integration, data pipelines and deep-learning models.
+                        With a background in R&amp;D and full-stack web development, I enjoy building the whole pipeline
+                        end to end: experiment platforms, hardware integration, data pipelines and deep-learning models.
                     </p>
                     <div class="tab-titles" role="tablist">
                         <button type="button" class="tab-links active-link" onclick="opentab('skills', this)">Skills</button>
@@ -131,14 +133,16 @@
                     <div class="tab-contents active-tab" id="skills">
                         <ul>
                             <li><span>Python (Advanced)</span><br> Async/await, threading, Playwright, Flask, automation scripts</li>
+                            <li><span>Computer Science Fundamentals</span><br> Data structures and algorithms, object-oriented programming (C++), database systems, operating systems, system design fundamentals</li>
                             <li><span>Digital Signal Processing</span><br> EEG/ECG signal analysis, filtering, feature extraction</li>
                             <li><span>Machine Learning & AI</span><br> Deep learning, neural networks, classification, data analytics</li>
-                            <li><span>Data Science & Visualisation</span><br> Statistical analysis, data pipelines, interactive GUIs</li>
+                            <li><span>Data Science & Data Engineering</span><br> Data pipelines, statistical analysis, data visualisation, interactive GUIs</li>
                             <li><span>Web Automation & Data Collection</span><br> Playwright, network interception, large-scale data collection</li>
                             <li><span>Hardware-Software Integration</span><br> Emotiv EEG, Gazepoint eye tracker, Lab Streaming Layer (LSL)</li>
                             <li><span>API & Cloud Integration</span><br> Anthropic Claude API, Google Cloud APIs (Sheets, Drive, OAuth)</li>
                             <li><span>Web Development</span><br> HTML, CSS, Bootstrap, JavaScript, Node.js, Express.js, Flask</li>
                             <li><span>Tools & Platforms</span><br> Git, GitHub, MATLAB, Google Workspace automation</li>
+                            <li><span>Soft Skills</span><br> Presentation and communication, critical thinking, teaching and mentoring, cross-functional teamwork</li>
                         </ul>
                     </div>
                     <!-- Experince -->
@@ -148,7 +152,7 @@
                                 Teaching assistant for Cybersecurity Fundamentals, Web Systems and Technologies,
                                 Database Systems, and Introduction to Computer Systems.
                             </li>
-                            <li><span>Industrial Doctorate — Mashwire (Sep 2024 – Present)</span><br>
+                            <li><span>Industrial Doctorate — <a href="https://www.mashwire.com.sg/" class="ext-link" target="_blank" rel="noopener">Mashwire</a> (Sep 2024 – Present)</span><br>
                                 Industry-partnered doctoral research (DEng) in neuromarketing, Singapore.
                             </li>
                             <li><span>R&D Engineer — Chetak Technology Ltd (Jul 2024 – Aug 2024)</span><br>
@@ -156,7 +160,7 @@
                             </li>
                             <li><span>Full Stack Intern — IQUED (Jun 2023 – Aug 2023)</span><br>
                                 Built the IQUED EdTech website in a cross-functional team, using HTML, CSS, Bootstrap and
-                                JavaScript for the front end, and Node.js and Express.js for the back end.
+                                JavaScript for the front end, Node.js and Express.js for the back end, and Git for version control.
                             </li>
                             <li><span>Campus Ambassador — SKOLAR (Nov 2022 – Feb 2023)</span></li>
                             <li><span>Academic Tutor — Tutor.com (Jan 2021 – Feb 2021)</span><br>
@@ -171,13 +175,13 @@
                             <li><span>Doctor of Engineering (DEng), Neuromarketing (Sep 2024 – Sep 2028)</span><br>
                                 Singapore Institute of Technology, Singapore
                             </li>
-                            <li><span>B.Tech in Electronics & Communication Engineering (Dec 2020 – May 2024)</span><br>
+                            <li><span>Bachelor of Technology (B.Tech), Electronics and Communication Engineering (Dec 2020 – May 2024)</span><br>
                                 National Institute of Technology Calicut, Kerala, India
                             </li>
-                            <li><span>Intermediate Education (Apr 2018 – May 2020)</span><br>
+                            <li><span>Higher Secondary Education, Class 12 (Apr 2018 – May 2020)</span><br>
                                 Narayana Junior College, Tirupati, India
                             </li>
-                            <li><span>Secondary Education (Jun 2014 – Apr 2018)</span><br>
+                            <li><span>Secondary Education, Class 10 (Jun 2014 – Apr 2018)</span><br>
                                 Keshava Reddy School, Chandragiri, India
                             </li>
                         </ul>
@@ -232,10 +236,9 @@
             </div>
             <div class="work-list">
                 <article class="work reveal" style="--i:0">
-                    <div class="work-visual" role="img" aria-label="Illustration of EEG brain signals">
-                        <svg class="wv-waves" viewBox="0 0 320 180" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,33.0 4,29.6 8,32.0 12,30.9 16,35.7 20,36.5 24,40.2 28,41.9 32,35.7 36,35.3 40,28.9 44,31.0 48,25.1 52,27.9 56,29.1 60,27.6 64,30.4 68,24.4 72,24.2 76,17.5 80,20.6 84,19.4 88,22.9 92,26.5 96,30.2 100,33.0 104,31.5 108,32.6 112,27.6 116,31.5 120,30.8 124,35.0 128,36.8 132,39.8 136,41.9 140,37.1 144,39.1 148,31.1 152,30.3 156,26.7 160,28.5 164,30.0 168,29.8 172,30.3 176,27.5 180,25.6 184,19.4 188,21.8 192,17.1 196,21.7 200,23.6 204,27.9 208,33.2 212,30.3 216,34.5 220,27.8 224,31.7 228,29.8 232,33.4 236,36.5 240,39.2 244,43.9 248,38.4 252,40.3 256,31.2 260,33.0 264,28.7 268,30.2 272,31.2 276,28.7 280,32.1 284,27.8 288,26.8 292,21.0 296,20.2 300,17.3 304,18.7 308,24.7 312,24.1 316,30.5 320,28.5" style="opacity:0.35"/><polyline points="0,54.7 4,56.6 8,54.8 12,56.4 16,59.4 20,55.8 24,56.0 28,51.9 32,53.7 36,56.4 40,57.8 44,66.2 48,65.8 52,69.5 56,71.3 60,66.7 64,67.3 68,60.4 72,58.2 76,55.2 80,52.9 84,57.3 88,52.9 92,59.0 96,58.1 100,56.1 104,58.3 108,53.2 112,57.5 116,58.2 120,62.6 124,67.8 128,66.9 132,71.3 136,68.0 140,64.3 144,61.6 148,53.4 152,54.5 156,51.2 160,52.5 164,55.3 168,55.7 172,59.5 176,55.6 180,55.8 184,57.6 188,55.0 192,60.2 196,62.8 200,67.8 204,70.6 208,68.7 212,70.2 216,63.8 220,61.3 224,57.4 228,52.7 232,52.9 236,49.5 240,55.7 244,57.0 248,55.0 252,60.5 256,55.3 260,58.7 264,60.3 268,59.3 272,65.0 276,63.2 280,69.1 284,69.5 288,68.9 292,68.7 296,61.2 300,57.9 304,52.7 308,51.0 312,54.6 316,52.1 320,57.6" style="opacity:0.47"/><polyline points="0,92.6 4,88.5 8,79.7 12,82.8 16,85.1 20,84.6 24,90.0 28,85.1 32,83.0 36,86.3 40,88.0 44,95.3 48,98.6 52,93.1 56,94.8 60,95.3 64,95.5 68,100.3 72,96.8 76,91.0 80,86.3 84,82.4 88,85.9 92,89.6 96,85.4 100,84.1 104,80.5 108,80.8 112,88.2 116,93.5 120,95.3 124,95.7 128,90.7 132,93.8 136,99.2 140,97.2 144,98.8 148,94.5 152,88.0 156,88.6 160,86.3 164,88.3 168,91.2 172,83.2 176,78.6 180,81.9 184,81.5 188,88.5 192,95.0 196,89.7 200,91.1 204,92.8 208,93.7 212,103.1 216,100.9 220,94.9 224,92.9 228,87.1 232,89.4 236,93.4 240,87.5 244,86.1 248,80.0 252,78.6 256,83.9 260,86.7 264,88.5 268,91.6 272,85.3 276,89.3 280,95.1 284,96.9 288,101.3 292,97.3 296,91.5 300,92.3 304,91.3 308,94.1 312,94.3 316,86.9 320,82.6" style="opacity:0.59"/><polyline points="0,116.0 4,113.1 8,113.9 12,119.4 16,115.3 20,117.7 24,112.5 28,112.4 32,111.7 36,112.8 40,120.7 44,121.5 48,127.9 52,125.8 56,124.1 60,124.6 64,122.3 68,127.1 72,127.1 76,130.7 80,128.2 84,123.6 88,123.3 92,114.7 96,113.5 100,111.9 104,114.5 108,117.1 112,114.1 116,115.7 120,111.7 124,112.6 128,114.3 132,113.8 136,123.9 140,124.0 144,127.6 148,127.3 152,125.6 156,123.7 160,122.7 164,126.8 168,126.0 172,130.3 176,128.0 180,120.1 184,119.2 188,111.7 192,113.2 196,111.8 200,114.5 204,118.9 208,113.2 212,116.8 216,110.9 220,111.4 224,114.3 228,117.9 232,125.6 236,123.9 240,131.1 244,126.9 248,125.5 252,123.1 256,121.0 260,126.1 264,126.5 268,127.3 272,123.7 276,118.5 280,118.2 284,111.0 288,112.5 292,111.6 296,116.8 300,118.4 304,115.2 308,115.3 312,110.0 316,114.9 320,116.5" style="opacity:0.71"/><polyline points="0,141.8 4,150.3 8,142.9 12,142.3 16,140.7 20,147.6 24,150.7 28,148.7 32,149.8 36,143.9 40,151.0 44,153.0 48,157.6 52,154.1 56,151.3 60,153.7 64,157.0 68,162.2 72,157.1 76,155.2 80,150.7 84,154.0 88,157.6 92,155.0 96,154.5 100,146.2 104,149.1 108,149.3 112,154.8 116,146.3 120,144.0 124,141.9 128,142.9 132,150.1 136,143.8 140,143.5 144,138.1 148,143.9 152,145.6 156,148.6 160,147.3 164,141.2 168,145.6 172,146.8 176,153.7 180,150.6 184,148.8 188,150.1 192,151.4 196,158.8 200,156.0 204,158.9 208,152.3 212,156.2 216,157.5 220,159.8 224,157.9 228,151.2 232,152.1 236,151.8 240,157.7 244,154.6 248,151.4 252,145.4 256,144.9 260,152.3 264,147.4 268,147.0 272,137.4 276,141.6 280,143.1 284,147.2 288,144.8 292,139.9 296,139.9 300,140.7 304,149.0 308,147.5 312,146.4 316,142.5 320,146.0" style="opacity:0.83"/></svg>
-                        <i class="fa-solid fa-brain wv-icon" aria-hidden="true"></i>
-                        <span class="wv-badge ">Published, IEEE ICHMS 2026</span>
+                    <div class="work-visual">
+                        <img src="images/spectraltraitnet.jpg" alt="Illustration: EEG signals from a person are classified as bargain hunter or non-bargain hunter" loading="lazy" width="1200" height="675">
+                        <span class="wv-badge">Published, IEEE ICHMS 2026</span>
                     </div>
                     <div class="layer">
                         <h3>SpectralTraitNet: Spotting Bargain Hunters from EEG</h3>
@@ -247,9 +250,8 @@
                     </div>
                 </article>
                 <article class="work reveal" style="--i:1">
-                    <div class="work-visual" role="img" aria-label="Illustration of EEG and eye-movement signals">
-                        <svg class="wv-waves" viewBox="0 0 320 180" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,34.6 4,35.4 8,27.0 12,24.3 16,21.7 20,24.9 24,29.6 28,24.2 32,26.2 36,16.9 40,20.2 44,20.3 48,28.8 52,29.4 56,26.4 60,25.7 64,20.6 68,29.3 72,31.3 76,35.9 80,35.4 84,31.4 88,31.0 92,33.5 96,39.2 100,40.2 104,41.0 108,34.0 112,32.8 116,33.0 120,34.4 124,37.6 128,34.8 132,31.7 136,25.1 140,26.1 144,28.1 148,31.1 152,29.7 156,23.8 160,22.1 164,18.3 168,23.4 172,24.5 176,29.4 180,23.5 184,23.0 188,24.2 192,24.1 196,32.5 200,31.5 204,34.1 208,30.2 212,29.9 216,31.4 220,35.5 224,42.4 228,38.7 232,37.4 236,31.1 240,35.7 244,37.2 248,38.5 252,38.2 256,31.3 260,30.4 264,24.6 268,30.7 272,29.5 276,32.5 280,24.8 284,21.1 288,20.8 292,20.2 296,26.9 300,25.7 304,26.6 308,19.2 312,21.7 316,24.9 320,29.3" style="opacity:0.35"/><polyline points="0,53.3 4,56.3 8,55.5 12,65.4 16,65.4 20,70.7 24,69.5 28,68.5 32,60.9 36,61.4 40,56.4 44,59.8 48,58.4 52,58.7 56,53.0 60,50.4 64,48.7 68,53.2 72,57.5 76,62.8 80,65.4 84,65.8 88,66.6 92,63.4 96,64.0 100,62.8 104,65.9 108,67.3 112,65.7 116,59.7 120,54.8 124,49.3 128,51.3 132,53.0 136,57.1 140,58.1 144,60.0 148,58.2 152,58.3 156,59.5 160,67.2 164,65.6 168,72.7 172,68.4 176,68.1 180,58.7 184,57.4 188,53.0 192,59.3 196,56.6 200,57.9 204,51.9 208,53.3 212,48.3 216,55.6 220,55.6 224,67.5 228,66.8 232,70.0 236,65.2 240,65.5 244,60.1 248,63.2 252,60.2 256,64.3 260,59.2 264,59.6 268,50.7 272,49.7 276,48.6 280,56.0 284,57.3 288,64.1 292,60.1 296,63.7 300,58.9 304,64.3 308,62.6 312,69.7 316,67.7 320,69.5" style="opacity:0.47"/><polyline points="0,95.6 4,93.5 8,98.8 12,96.7 16,95.4 20,96.3 24,89.9 28,88.5 32,83.7 36,80.2 40,83.2 44,81.4 48,83.0 52,88.6 56,86.7 60,88.3 64,84.6 68,85.5 72,84.4 76,81.4 80,87.2 84,91.1 88,94.2 92,99.4 96,98.0 100,99.3 104,98.7 108,94.3 112,95.7 116,90.2 120,92.5 124,92.7 128,91.1 132,96.4 136,91.8 140,92.7 144,90.4 148,83.4 152,83.2 156,77.8 160,79.3 164,82.9 168,82.5 172,89.8 176,86.5 180,88.3 184,90.1 188,86.1 192,89.4 196,88.0 200,88.8 204,95.3 208,94.8 212,101.3 216,101.6 220,99.6 224,99.8 228,95.2 232,93.0 236,91.6 240,89.0 244,93.5 248,91.1 252,90.3 256,91.8 260,87.0 264,88.1 268,81.1 272,80.3 276,79.3 280,76.9 284,84.7 288,85.0 292,87.3 296,91.1 300,91.0 304,93.4 308,89.5 312,88.2 316,92.4 320,90.2" style="opacity:0.59"/><polyline points="0,125.4 4,125.5 8,129.3 12,130.1 16,121.5 20,121.6 24,121.3 28,121.4 32,125.4 36,116.9 40,111.4 44,113.7 48,112.9 52,117.7 56,117.0 60,107.5 64,112.2 68,113.1 72,118.2 76,118.7 80,113.7 84,114.0 88,117.4 92,122.3 96,127.4 100,121.5 104,122.0 108,122.3 112,124.6 116,132.3 120,130.1 124,123.4 128,123.1 132,123.4 136,129.3 140,127.5 144,118.3 148,117.5 152,115.0 156,118.9 160,121.0 164,115.2 168,113.3 172,111.3 176,112.8 180,117.3 184,114.9 188,111.0 192,113.3 196,113.0 200,122.2 204,121.0 208,117.5 212,120.7 216,118.5 220,126.3 224,130.1 228,126.8 232,125.3 236,121.8 240,125.4 244,131.4 248,127.6 252,126.0 256,119.3 260,117.7 264,125.7 268,123.0 272,117.6 276,114.4 280,109.1 284,115.4 288,117.8 292,114.5 296,113.2 300,106.7 304,111.7 308,120.0 312,116.6 316,116.9 320,113.9" style="opacity:0.71"/><polyline points="0,147.1 4,148.8 8,144.0 12,143.7 16,147.5 20,147.9 24,154.8 28,161.6 32,158.3 36,158.3 40,155.5 44,149.7 48,155.1 52,158.2 56,153.5 60,153.4 64,149.1 68,139.5 72,142.2 76,145.2 80,144.6 84,146.5 88,147.8 92,143.3 96,145.1 100,149.2 104,150.6 108,156.7 112,162.4 116,156.6 120,156.9 124,153.4 128,152.3 132,155.1 136,158.0 140,153.0 144,151.2 148,145.2 152,137.5 156,141.0 160,144.2 164,144.9 168,148.9 172,147.2 176,141.4 180,144.1 184,150.1 188,152.7 192,157.7 196,161.6 200,154.5 204,153.3 208,155.2 212,151.4 216,156.7 220,156.9 224,149.5 228,146.9 232,143.6 236,138.8 240,143.0 244,147.3 248,145.9 252,146.9 256,146.7 260,142.1 264,146.7 268,151.8 272,154.6 276,159.8 280,159.1 284,155.0 288,153.8 292,154.8 296,152.7 300,156.6 304,157.6 308,148.3 312,145.1 316,141.0 320,139.0" style="opacity:0.83"/></svg>
-                        <i class="fa-solid fa-face-smile wv-icon" aria-hidden="true"></i>
+                    <div class="work-visual">
+                        <img src="images/emotion-recognition.jpg?v=4" alt="Illustration: EEG and eye-movement signals are used to recognise seven emotions, happy, sad, fear, anger, disgust, surprise and neutral" loading="lazy" width="1200" height="675">
                         <span class="wv-badge wv-badge--progress">In progress</span>
                     </div>
                     <div class="layer">
@@ -268,41 +270,23 @@
                         <p>A Flask platform that runs neuromarketing studies end to end, recording EEG (Emotiv), eye
                             tracking (Gazepoint) and behavioural data in sync via Lab Streaming Layer while participants
                             browse and buy products from their wishlist. Includes baseline recording, timed stimuli,
-                            questionnaires and session resume.</p>
+                            questionnaires and session resume, plus an automated pipeline that exports new survey
+                            responses through the Google Sheets and Drive APIs.</p>
+                        <ul class="work-tags"><li>Python</li><li>Flask</li><li>Lab Streaming Layer</li><li>EEG</li><li>Eye Tracking</li><li>Google APIs</li></ul>
                         <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </div>
                 </article>
                 <article class="work reveal" style="--i:3">
                     <div class="work-visual" role="img" aria-label="Illustration of product listings collected into a dataset">
-                        <svg class="wv-art" viewBox="0 0 320 180" aria-hidden="true"><rect x="30" y="28" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="36" y="34" width="34" height="24" rx="3" fill="#3fa9dd" fill-opacity=".75"/><rect x="36" y="63" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="36" y="71" width="18" height="6" rx="3" fill="#3fd0c2"/><rect x="84" y="28" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="90" y="34" width="34" height="24" rx="3" fill="#3fd0c2" fill-opacity=".75"/><rect x="90" y="63" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="90" y="71" width="18" height="6" rx="3" fill="#3fd0c2"/><rect x="138" y="28" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="144" y="34" width="34" height="24" rx="3" fill="#f4c95d" fill-opacity=".75"/><rect x="144" y="63" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="144" y="71" width="18" height="6" rx="3" fill="#3fd0c2"/><rect x="30" y="94" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="36" y="100" width="34" height="24" rx="3" fill="#3fd0c2" fill-opacity=".75"/><rect x="36" y="129" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="36" y="137" width="18" height="6" rx="3" fill="#3fd0c2"/><rect x="84" y="94" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="90" y="100" width="34" height="24" rx="3" fill="#f4c95d" fill-opacity=".75"/><rect x="90" y="129" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="90" y="137" width="18" height="6" rx="3" fill="#3fd0c2"/><rect x="138" y="94" width="46" height="58" rx="5" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".35"/><rect x="144" y="100" width="34" height="24" rx="3" fill="#3fa9dd" fill-opacity=".75"/><rect x="144" y="129" width="30" height="4" rx="2" fill="#cfe9e6" fill-opacity=".6"/><rect x="144" y="137" width="18" height="6" rx="3" fill="#3fd0c2"/><path d="M200 90 H228" stroke="#3fd0c2" stroke-width="2" marker-end="url(#ah)"/><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3fd0c2"/></marker></defs><g transform="translate(240 52)"><ellipse cx="28" cy="8" rx="28" ry="8" fill="#163a5a" stroke="#3fd0c2"/><path d="M0 8 V68 A28 8 0 0 0 56 68 V8" fill="#163a5a" stroke="#3fd0c2"/><path d="M0 28 A28 8 0 0 0 56 28 M0 48 A28 8 0 0 0 56 48" fill="none" stroke="#3fd0c2" stroke-opacity=".6"/></g><text x="268" y="146" font-size="8" fill="#cfe9e6" fill-opacity=".7" font-family="sans-serif" text-anchor="middle">dataset</text></svg>
+                        <svg class="wv-art" viewBox="0 0 320 180" aria-hidden="true"><rect x="30" y="28" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="36" y="34" width="34" height="24" rx="3" fill="#8fa3c7" fill-opacity=".75"/><rect x="36" y="63" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="36" y="71" width="18" height="6" rx="3" fill="#f27a52"/><rect x="84" y="28" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="90" y="34" width="34" height="24" rx="3" fill="#f27a52" fill-opacity=".75"/><rect x="90" y="63" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="90" y="71" width="18" height="6" rx="3" fill="#f27a52"/><rect x="138" y="28" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="144" y="34" width="34" height="24" rx="3" fill="#f2a541" fill-opacity=".75"/><rect x="144" y="63" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="144" y="71" width="18" height="6" rx="3" fill="#f27a52"/><rect x="30" y="94" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="36" y="100" width="34" height="24" rx="3" fill="#f27a52" fill-opacity=".75"/><rect x="36" y="129" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="36" y="137" width="18" height="6" rx="3" fill="#f27a52"/><rect x="84" y="94" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="90" y="100" width="34" height="24" rx="3" fill="#f2a541" fill-opacity=".75"/><rect x="90" y="129" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="90" y="137" width="18" height="6" rx="3" fill="#f27a52"/><rect x="138" y="94" width="46" height="58" rx="5" fill="#1b2b4d" stroke="#f27a52" stroke-opacity=".35"/><rect x="144" y="100" width="34" height="24" rx="3" fill="#8fa3c7" fill-opacity=".75"/><rect x="144" y="129" width="30" height="4" rx="2" fill="#e6e9ef" fill-opacity=".6"/><rect x="144" y="137" width="18" height="6" rx="3" fill="#f27a52"/><path d="M200 90 H228" stroke="#f27a52" stroke-width="2" marker-end="url(#ah)"/><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#f27a52"/></marker></defs><g transform="translate(240 52)"><ellipse cx="28" cy="8" rx="28" ry="8" fill="#24365e" stroke="#f27a52"/><path d="M0 8 V68 A28 8 0 0 0 56 68 V8" fill="#24365e" stroke="#f27a52"/><path d="M0 28 A28 8 0 0 0 56 28 M0 48 A28 8 0 0 0 56 48" fill="none" stroke="#f27a52" stroke-opacity=".6"/></g><text x="268" y="146" font-size="8" fill="#e6e9ef" fill-opacity=".7" font-family="sans-serif" text-anchor="middle">dataset</text></svg>
                     </div>
                     <div class="layer">
                         <h3>E-commerce Product Collector</h3>
-                        <p>Collects product listings — titles, prices, ratings and images — from Amazon, Lazada and
-                            Shopee to build stimulus sets for neuromarketing studies. Built with Playwright, with image
-                            de-duplication and AI-assisted data cleaning using the Claude API.</p>
-                        <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
-                    </div>
-                </article>
-                <article class="work reveal" style="--i:4">
-                    <div class="work-visual" role="img" aria-label="Illustration of a product data dashboard">
-                        <svg class="wv-art" viewBox="0 0 320 180" aria-hidden="true"><rect x="30" y="20" width="260" height="140" rx="8" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".5"/><rect x="30" y="20" width="62" height="140" rx="8" fill="#163a5a"/><rect x="40" y="36" width="40" height="7" rx="3.5" fill="#3fd0c2" fill-opacity="1"/><rect x="40" y="52" width="32" height="7" rx="3.5" fill="#cfe9e6" fill-opacity="0.4"/><rect x="40" y="68" width="36" height="7" rx="3.5" fill="#cfe9e6" fill-opacity="0.4"/><rect x="40" y="84" width="28" height="7" rx="3.5" fill="#cfe9e6" fill-opacity="0.4"/><rect x="104" y="30" width="100" height="12" rx="6" fill="none" stroke="#cfe9e6" stroke-opacity=".5"/><circle cx="113" cy="36" r="3" fill="none" stroke="#cfe9e6" stroke-opacity=".7"/><rect x="112" y="80" width="10" height="30" rx="2" fill="#3fd0c2" fill-opacity="0.5"/><rect x="128" y="62" width="10" height="48" rx="2" fill="#3fd0c2" fill-opacity="0.6"/><rect x="144" y="88" width="10" height="22" rx="2" fill="#3fd0c2" fill-opacity="0.7"/><rect x="160" y="54" width="10" height="56" rx="2" fill="#3fd0c2" fill-opacity="0.5"/><rect x="176" y="70" width="10" height="40" rx="2" fill="#3fd0c2" fill-opacity="0.6"/><rect x="192" y="46" width="10" height="64" rx="2" fill="#3fd0c2" fill-opacity="0.7"/><line x1="106" y1="112" x2="206" y2="112" stroke="#cfe9e6" stroke-opacity=".3"/><rect x="216" y="50" width="60" height="6" rx="3" fill="#cfe9e6" fill-opacity="0.65"/><rect x="216" y="64" width="48" height="6" rx="3" fill="#cfe9e6" fill-opacity="0.35"/><rect x="216" y="78" width="54" height="6" rx="3" fill="#cfe9e6" fill-opacity="0.35"/><rect x="216" y="92" width="40" height="6" rx="3" fill="#cfe9e6" fill-opacity="0.35"/><rect x="216" y="106" width="58" height="6" rx="3" fill="#cfe9e6" fill-opacity="0.35"/><rect x="104" y="124" width="40" height="26" rx="4" fill="#3fa9dd" fill-opacity=".6"/><rect x="150" y="124" width="40" height="26" rx="4" fill="#f4c95d" fill-opacity=".6"/><rect x="196" y="124" width="40" height="26" rx="4" fill="#3fd0c2" fill-opacity=".6"/><path d="M248 126 l14 0 l-7 -9 z" fill="#f4c95d"/><text x="255" y="146" font-size="7" fill="#f4c95d" font-family="sans-serif" text-anchor="middle">missing</text></svg>
-                    </div>
-                    <div class="layer">
-                        <h3>Product Data Viewer</h3>
-                        <p>A local web tool for reviewing hundreds of collected products: filters by category and
-                            platform, full-text search, zoomable image galleries and warnings for missing fields.</p>
-                        <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
-                    </div>
-                </article>
-                <article class="work reveal" style="--i:5">
-                    <div class="work-visual" role="img" aria-label="Illustration of survey responses flowing to a spreadsheet">
-                        <svg class="wv-art" viewBox="0 0 320 180" aria-hidden="true"><rect x="22" y="38" width="76" height="100" rx="6" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".5"/><rect x="32" y="48" width="44" height="7" rx="3.5" fill="#cfe9e6" fill-opacity=".7"/><circle cx="37" cy="70" r="4" fill="none" stroke="#3fd0c2"/><rect x="46" y="67" width="36" height="5" rx="2.5" fill="#cfe9e6" fill-opacity=".45"/><circle cx="37" cy="86" r="4" fill="#3fd0c2" stroke="#3fd0c2"/><rect x="46" y="83" width="28" height="5" rx="2.5" fill="#cfe9e6" fill-opacity=".45"/><circle cx="37" cy="102" r="4" fill="none" stroke="#3fd0c2"/><rect x="46" y="99" width="40" height="5" rx="2.5" fill="#cfe9e6" fill-opacity=".45"/><circle cx="37" cy="118" r="4" fill="none" stroke="#3fd0c2"/><rect x="46" y="115" width="30" height="5" rx="2.5" fill="#cfe9e6" fill-opacity=".45"/><defs><marker id="ah2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3fd0c2"/></marker></defs><path d="M102 88 H124" stroke="#3fd0c2" stroke-width="2" marker-end="url(#ah2)"/><path d="M192 88 H214" stroke="#3fd0c2" stroke-width="2" marker-end="url(#ah2)"/><path d="M134 104 a16 16 0 0 1 2 -32 a22 22 0 0 1 42 -4 a15 15 0 0 1 8 36 z" fill="#163a5a" stroke="#3fd0c2"/><path d="M160 96 v-18 m-7 7 l7 -7 l7 7" stroke="#3fd0c2" stroke-width="2" fill="none"/><rect x="222" y="38" width="78" height="100" rx="6" fill="#0f2c47" stroke="#3fd0c2" stroke-opacity=".5"/><line x1="222" y1="56" x2="300" y2="56" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="222" y1="72" x2="300" y2="72" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="222" y1="88" x2="300" y2="88" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="222" y1="104" x2="300" y2="104" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="222" y1="120" x2="300" y2="120" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="248" y1="38" x2="248" y2="138" stroke="#cfe9e6" stroke-opacity=".25"/><line x1="274" y1="38" x2="274" y2="138" stroke="#cfe9e6" stroke-opacity=".25"/><rect x="222" y="120" width="78" height="18" fill="#3fd0c2" fill-opacity=".25"/><text x="261" y="133" font-size="7" fill="#3fd0c2" font-family="sans-serif" text-anchor="middle">+ new rows</text></svg>
-                    </div>
-                    <div class="layer">
-                        <h3>Survey Data Pipeline</h3>
-                        <p>Automatically exports new Google Forms responses — demographics, personality and shopping
-                            behaviour — through the Google Sheets and Drive APIs, fetching only what's new on each run.</p>
+                        <p>Collects product listings (titles, prices, ratings and images) from e-commerce marketplaces to
+                            build stimulus sets for neuromarketing studies. Built with Playwright, with image de-duplication,
+                            AI-assisted data cleaning using the Claude API, and a local review tool for filtering,
+                            searching and checking the collected products.</p>
+                        <ul class="work-tags"><li>Python</li><li>Playwright</li><li>Web Scraping</li><li>Claude API</li><li>Data Cleaning</li></ul>
                         <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </div>
                 </article>
