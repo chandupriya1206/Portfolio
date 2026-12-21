@@ -22,16 +22,17 @@
     <link rel="icon" type="image/png" href="images/favicon.png?v=2">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
     <!-- bump ?v= whenever styles.css changes, so browsers fetch the new file -->
-    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-21">
+    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-21h">
     <script>
         // apply the saved theme before the page draws (no dark flash for light-mode visitors)
         try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-mode'); } catch (e) {}
+        document.documentElement.classList.add('js');
     </script>
     <script src="https://kit.fontawesome.com/3afe15579e.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <nav>
+    <nav id="navbar">
         <a href="#header" class="brand">
             <img src="images/logo-cpm-white.png" class="logo logo-on-dark" alt="" width="146" height="128">
             <img src="images/logo-cpm-navy.png" class="logo logo-on-light" alt="" width="146" height="128">
@@ -40,9 +41,9 @@
         <ul id="sidemenu" aria-label="Main menu">
             <li><a href="#header">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
+            <li><a href="#research">Research</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#events">Events</a></li>
+            <!-- Events is hidden until real events are added: <li><a href="#events">Events</a></li> -->
             <li><a href="#publications">Publications</a></li>
             <li><a href="#contact">Contact</a></li>
             <li class="close-item"><button type="button" class="icon-btn" onclick="closemenu()" aria-label="Close menu"><i class="fas fa-times" aria-hidden="true"></i></button></li>
@@ -57,35 +58,70 @@
         </div>
     </nav>
 
-    <div id="header">
-        <div class="container">
-            <div class="header-text">
-
-                <h1>Hi, I'm <span> Chandu Priya </span> <br> Matavalam </h1>
-                <br>
-                <p>PhD Scholar | <span id="typed-text"></span><span class="cursor">|</span></p>
+    <!-- hero -->
+    <header id="header">
+        <div class="container hero">
+            <div class="hero-text">
+                <p class="hero-hi hero-anim" style="--d:1">Hi, I'm</p>
+                <h1 class="hero-anim" style="--d:2"><span class="accent">Chandu Priya</span> Matavalam</h1>
+                <p class="hero-lead hero-anim" style="--d:3">
+                    I build machine learning and deep learning models that predict consumer behaviour from
+                    brain signals (EEG).
+                </p>
+                <ul class="hero-tags hero-anim" style="--d:4" aria-label="Focus areas">
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                    <li>Applied AI</li>
+                    <li>Data Science</li>
+                    <li>Consumer Behaviour</li>
+                </ul>
+                <div class="hero-actions hero-anim" style="--d:5">
+                    <a href="#research" class="btn btn2">Explore my research</a>
+                    <a href="images/chandupriya Resume.pdf" download class="btn btn-ghost"><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+                </div>
+                <div class="hero-social hero-anim" style="--d:6">
+                    <a href="https://www.linkedin.com/in/chandupriya" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:chandupriya0506@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-photo hero-anim" style="--d:2">
+                <div class="photo-frame">
+                    <img src="images/nom1-transformed cropped.png" alt="Photo of Chandu Priya Matavalam" width="632" height="729">
+                </div>
             </div>
         </div>
-    </div>
+    </header>
 
+    <main>
     <!-- about -->
-    <div id="about" class="reveal">
+    <section id="about">
         <div class="container">
+            <div class="section-head reveal">
+                <h2 class="sub-title">About Me</h2>
+            </div>
             <div class="row">
                 <div class="about-col-1">
-                    <img src="images/nom1-transformed cropped.png" alt="Photo of Chandu Priya">
+                    <ul class="facts">
+                        <li class="reveal" style="--i:0"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><small>Based in</small>Singapore</span></li>
+                        <li class="reveal" style="--i:1"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><small>PhD in Neuromarketing · 2024 – 2028</small>Singapore Institute of Technology</span></li>
+                        <li class="reveal" style="--i:2"><i class="fa-solid fa-building" aria-hidden="true"></i><span><small>Industrial doctorate partner</small>Mashwire</span></li>
+                        <li class="reveal" style="--i:3"><i class="fa-solid fa-microchip" aria-hidden="true"></i><span><small>B.Tech, Electronics &amp; Communication</small>NIT Calicut</span></li>
+                    </ul>
                 </div>
-                <div class="about-col-2">
-                    <h1 class="sub-title">About Me</h1>
-                    <p>
-                        I am a PhD scholar dedicated to advancing my expertise in biomedical engineering, signal
-                        processing, machine learning, and AI. My work centers on brain-computer interface (BCI)
-                        systems, neuromarketing, signal processing, AI, and data analytics. Previously, I honed my
-                        skills in solving complex problems using C++, object-oriented programming, and full-stack
-                        web development. I'm driven to explore and deliver impactful research that supports
-                        industry advancements.
+                <div class="about-col-2 reveal">
+                    <p class="about-lead">
+                        I'm a PhD researcher in neuromarketing at the Singapore Institute of Technology, on an
+                        industrial doctorate with Mashwire. My work uses brain-computer interface tools — EEG and
+                        eye tracking — together with signal processing and machine learning to understand how people
+                        respond to products, and to predict consumer traits from neural signals.
                     </p>
-                    <div class="tab-titles">
+                    <p>
+                        Before my PhD, I studied Electronics &amp; Communication Engineering at NIT Calicut and worked
+                        across R&amp;D and full-stack web development. I enjoy building the whole research pipeline:
+                        experiment platforms, hardware integration, data pipelines and deep-learning models.
+                    </p>
+                    <div class="tab-titles" role="tablist">
                         <button type="button" class="tab-links active-link" onclick="opentab('skills', this)">Skills</button>
                         <button type="button" class="tab-links" onclick="opentab('experience', this)">Experience</button>
                         <button type="button" class="tab-links" onclick="opentab('education', this)">Education</button>
@@ -99,7 +135,7 @@
                             <li><span>Digital Signal Processing</span><br> EEG/ECG signal analysis, filtering, feature extraction</li>
                             <li><span>Machine Learning & AI</span><br> Deep learning, neural networks, classification, data analytics</li>
                             <li><span>Data Science & Visualization</span><br> Statistical analysis, data pipelines, interactive GUIs</li>
-                            <li><span>Web Scraping & Automation</span><br> Playwright stealth, anti-bot strategies, network interception</li>
+                            <li><span>Web Automation & Data Collection</span><br> Playwright, network interception, large-scale data collection</li>
                             <li><span>Hardware-Software Integration</span><br> Emotiv EEG, Gazepoint eye tracker, Lab Streaming Layer (LSL)</li>
                             <li><span>API & Cloud Integration</span><br> Anthropic Claude API, Google Cloud APIs (Sheets, Drive, OAuth)</li>
                             <li><span>Web Development</span><br> HTML, CSS, Bootstrap, JavaScript, Node.js, Express.js, Flask</li>
@@ -187,95 +223,94 @@
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Services -->
-    <div id="services" class="reveal">
+    </section>
+
+    <!-- Research -->
+    <section id="research">
         <div class="container">
-            <h1 class="sub-title">What I Do</h1>
+            <div class="section-head reveal">
+                <h2 class="sub-title">What I Work On</h2>
+            </div>
             <div class="services-list">
-                <div>
-                    <i class="fa-solid fa-brain"></i>
-                    <h2>Neuromarketing & BCI</h2>
-                    <p>Researching consumer behaviour through brain-computer interface systems. My PhD work
-                        focuses on understanding how neural signals can predict consumer traits and preferences,
-                        bridging neuroscience and marketing to deliver actionable insights for the industry.</p>
+                <div class="reveal" style="--i:0">
+                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                    <h3>Neuromarketing &amp; BCI</h3>
+                    <p>Using EEG and eye tracking to measure how consumers respond to products — and turning
+                        neural signals into predictions of consumer traits and preferences that industry can act on.</p>
                 </div>
-                <div>
-                    <i class="fa-solid fa-wave-square"></i>
-                    <h2>Signal Processing & AI</h2>
-                    <p>Expertise in digital signal processing for biomedical applications — EEG and ECG signal
-                        analysis, feature extraction, deep learning-based classification, and data-driven modelling.
-                        Published work on ECG-based sleep apnea classification and EEG-based consumer trait prediction.</p>
+                <div class="reveal" style="--i:1">
+                    <i class="fa-solid fa-wave-square" aria-hidden="true"></i>
+                    <h3>Signal Processing &amp; AI</h3>
+                    <p>Filtering, feature extraction and deep-learning classification of biomedical signals.
+                        Published work on ECG-based sleep apnea classification and EEG-based consumer trait
+                        prediction.</p>
                 </div>
-                <div>
-                    <i class="fa-solid fa-gears"></i>
-                    <h2>Research Engineering</h2>
-                    <p>Building end-to-end research tools — web scrapers for stimulus collection, experiment
-                        platforms with EEG and eye-tracker hardware integration, automated data pipelines
-                        with Google Cloud APIs, and interactive visualization GUIs for data inspection.</p>
+                <div class="reveal" style="--i:2">
+                    <i class="fa-solid fa-gears" aria-hidden="true"></i>
+                    <h3>Research Engineering</h3>
+                    <p>End-to-end tools for running studies: experiment platforms synchronised with EEG and
+                        eye-tracker hardware, automated data pipelines on Google Cloud, and visual tools for
+                        inspecting data.</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- Projects section  -->
-    <div id="projects" class="reveal">
+    <section id="projects">
         <div class="container">
-            <h1 class="sub-title">My Work</h1>
+            <div class="section-head reveal">
+                <h2 class="sub-title">Selected Projects</h2>
+            </div>
             <div class="work-list">
-                <div class="work">
-                    <img src="images/work1.jpg" alt="E-commerce scraper project">
-                    <div class="layer">
-                        <h3>E-commerce Product Scraper</h3>
-                        <p>Multi-platform web scraper (Amazon, Lazada, Shopee) built with Playwright stealth mode.
-                            Features human-like scrolling, anti-bot evasion, image deduplication, and AI-powered
-                            data sanitization using the Anthropic Claude API. Collects product titles, prices, ratings,
-                            images, and details at scale.</p>
-                        <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/work2.png" alt="Neuromarketing experiment platform">
+                <article class="work reveal" style="--i:0">
+                    <img src="images/work2.png" alt="Neuromarketing experiment platform" loading="lazy">
                     <div class="layer">
                         <h3>Neuromarketing Experiment Platform</h3>
-                        <p>Flask-based experiment paradigm integrating Emotiv EEG and Gazepoint eye tracker via
-                            Lab Streaming Layer (LSL). Features real-time EEG marker synchronization, baseline recording,
-                            timed stimulus presentation, multi-question response flow, session resume capability,
-                            and clock synchronization between browser and LSL streams.</p>
+                        <p>A Flask platform that runs neuromarketing studies end to end: synchronised Emotiv EEG and
+                            Gazepoint eye-tracker recording via Lab Streaming Layer, baseline recording, timed stimuli,
+                            multi-question responses and session resume.</p>
                         <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </div>
-                </div>
-                <div class="work">
-                    <img src="images/bg3.jpg" alt="Product data viewer GUI">
+                </article>
+                <article class="work reveal" style="--i:1">
+                    <img src="images/work1.jpg" alt="E-commerce product collector" loading="lazy">
+                    <div class="layer">
+                        <h3>E-commerce Product Collector</h3>
+                        <p>Collects product listings — titles, prices, ratings and images — from Amazon, Lazada and
+                            Shopee to build stimulus sets for neuromarketing studies. Built with Playwright, with image
+                            de-duplication and AI-assisted data cleaning using the Claude API.</p>
+                        <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+                <article class="work reveal" style="--i:2">
+                    <img src="images/bg3.jpg" alt="Product data viewer" loading="lazy">
                     <div class="layer">
                         <h3>Product Data Viewer</h3>
-                        <p>Local web-based GUI for inspecting and filtering scraped product data. Features category
-                            and platform filters, full-text search, image galleries with modal zoom, missing-field
-                            warnings, and a jump bar for quick navigation across hundreds of products.</p>
+                        <p>A local web tool for reviewing hundreds of collected products: filters by category and
+                            platform, full-text search, zoomable image galleries and warnings for missing fields.</p>
                         <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </div>
-                </div>
-                <div class="work">
-                    <img src="images/bg4.jpg" alt="Survey data pipeline">
+                </article>
+                <article class="work reveal" style="--i:3">
+                    <img src="images/bg4.jpg" alt="Survey data pipeline" loading="lazy">
                     <div class="layer">
                         <h3>Survey Data Pipeline</h3>
-                        <p>Automated Google Forms response extraction using Google Cloud service accounts (Sheets &
-                            Drive APIs). Incremental processing with state tracking — only exports new responses on
-                            each run. Used for pre-test questionnaire data (demographics, personality, shopping
-                            behaviour) in the neuromarketing study.</p>
+                        <p>Automatically exports new Google Forms responses — demographics, personality and shopping
+                            behaviour — through the Google Sheets and Drive APIs, fetching only what's new on each run.</p>
                         <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener">View on GitHub<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
             </div>
-            <a href="https://github.com/chandupriya1206" class="btn">See more</a>
+            <a href="https://github.com/chandupriya1206" target="_blank" rel="noopener" class="btn reveal">See more on GitHub</a>
         </div>
-    </div>
+    </section>
 
 
-    <!-- Events section -->
-    <div id="events" class="reveal">
+    <!-- Events section: hidden until real events are added (remove "hidden" and restore the menu link) -->
+    <section id="events" hidden>
         <div class="container">
-            <h1 class="sub-title">Events</h1>
+            <h2 class="sub-title">Events</h2>
             <div class="events-grid">
                 <div class="event-card">
                     <div class="event-img">
@@ -284,86 +319,90 @@
                     <div class="event-info">
                         <span class="event-date">January 2024</span>
                         <h3>Event Name 1</h3>
-                        <p>Brief description of the event you attended and what you learned from it. Replace this with your actual experience and takeaways.</p>
-                    </div>
-                </div>
-                <div class="event-card">
-                    <div class="event-img">
-                        <img src="images/bg4.jpg" alt="Event 2 photo">
-                    </div>
-                    <div class="event-info">
-                        <span class="event-date">March 2024</span>
-                        <h3>Event Name 2</h3>
-                        <p>Brief description of the event you attended and what you learned from it. Replace this with your actual experience and takeaways.</p>
-                    </div>
-                </div>
-                <div class="event-card">
-                    <div class="event-img">
-                        <img src="images/bg3.jpg" alt="Event 3 photo">
-                    </div>
-                    <div class="event-info">
-                        <span class="event-date">June 2024</span>
-                        <h3>Event Name 3</h3>
-                        <p>Brief description of the event you attended and what you learned from it. Replace this with your actual experience and takeaways.</p>
+                        <p>Brief description of the event you attended and what you learned from it.</p>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- Publications section -->
-    <div id="publications" class="reveal">
+    <section id="publications">
         <div class="container">
-            <h1 class="sub-title">Publications</h1>
-            <div class="services-list">
-                <div>
-                    <i class="fa-solid fa-file-lines"></i>
-                    <h2>ECG Signal-Based Characterization and Classification of Sleep Apnea</h2>
-                    <p>Research on using ECG signals for automated detection and classification of sleep apnea
-                        events through signal processing and machine learning techniques.</p>
+            <div class="section-head reveal">
+                <h2 class="sub-title">Publications</h2>
+            </div>
+            <div class="services-list pub-list">
+                <div class="pub reveal" style="--i:0">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <div class="pub-body">
+                        <p class="pub-meta"><span class="pub-year">2026</span> IEEE ICHMS 2026 · Singapore</p>
+                        <h3><a href="https://ieeexplore.ieee.org/abstract/document/11602183" target="_blank" rel="noopener">Consumer Trait Prediction from EEG Using a Novel SpectralTraitNet for Neuromarketing Application</a></h3>
+                        <p class="pub-authors"><strong>Chandu Priya Matavalam</strong>, Sagila Gangadharan K., A. P. Vinod</p>
+                        <p>A lightweight deep-learning model, SpectralTraitNet, that identifies "Bargain Hunter" consumers
+                            from their brain data (EEG) recorded while browsing products — designed to generalise to people
+                            it has never seen.</p>
+                        <p class="pub-app"><span>Application</span> Personalised marketing — targeting promotions and pricing to the consumers most likely to respond.</p>
+                        <p class="pub-venue">2026 IEEE International Conference on Human-Machine Systems (ICHMS)</p>
+                        <div class="pub-links">
+                            <a href="https://ieeexplore.ieee.org/abstract/document/11602183" target="_blank" rel="noopener">Read on IEEE Xplore<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
                 </div>
-                <div>
-                    <i class="fa-solid fa-file-lines"></i>
-                    <h2>Consumer Trait Prediction from EEG Using a Novel SpectralTraitNet</h2>
-                    <p>A novel deep learning architecture (SpectralTraitNet) for predicting consumer personality
-                        traits from EEG signals — bridging neuroscience, AI, and neuromarketing applications.</p>
+                <div class="pub reveal" style="--i:1">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <div class="pub-body">
+                        <p class="pub-meta"><span class="pub-year">2024</span> IEEE-EMBS IECBES 2024 · Penang, Malaysia</p>
+                        <h3><a href="https://ieeexplore.ieee.org/abstract/document/10990556" target="_blank" rel="noopener">ECG Signal-Based Characterization and Classification of Sleep Apnea</a></h3>
+                        <p class="pub-authors"><strong>Chandu Priya Matavalam</strong>, Sainatha Rudra, Subha D Puthankattil</p>
+                        <p>A low-cost alternative to overnight polysomnography: detecting sleep apnea from heart signals (ECG)
+                            alone using heart-rate-variability features.</p>
+                        <p class="pub-app"><span>Application</span> Simple, affordable sleep apnea screening — without an expensive overnight sleep-lab test.</p>
+                        <p class="pub-venue">2024 IEEE-EMBS Conference on Biomedical Engineering and Sciences (IECBES)</p>
+                        <div class="pub-links">
+                            <a href="https://ieeexplore.ieee.org/abstract/document/10990556" target="_blank" rel="noopener">Read on IEEE Xplore<i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- Contact page -->
-
-    <div id="contact" class="reveal">
+    <section id="contact">
         <div class="container">
             <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact Me</h1>
-                    <p><i class="fas fa-paper-plane"></i> chandupriya0506@gmail.com</p>
+                <div class="contact-left reveal">
+                    <h2 class="sub-title">Get in Touch</h2>
+                    <p class="contact-intro">Open to full-time industry roles in machine learning, AI and data science, and research collaborations.</p>
+                    <p><i class="fas fa-paper-plane" aria-hidden="true"></i> <a href="mailto:chandupriya0506@gmail.com">chandupriya0506@gmail.com</a></p>
                     <div class="social-icons">
-                        <a href="https://www.facebook.com/chandupriya.matavalam/" aria-label="Facebook" target="_blank" rel="noopener"><i
-                                class="fa-brands fa-facebook"></i></a>
-                        <a href="https://twitter.com/chandup95610385" aria-label="Twitter" target="_blank" rel="noopener"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="https://www.instagram.com/m_priya_0356/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
                         <a href="https://www.linkedin.com/in/chandupriya" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/chandupriya1206" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://twitter.com/chandup95610385" aria-label="Twitter" target="_blank" rel="noopener"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/chandupriya.matavalam/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/m_priya_0356/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
                     </div>
                     <a href="images/chandupriya Resume.pdf" download class="btn btn2">Download Resume</a>
                 </div>
-                <div class="contact-right">
+                <div class="contact-right reveal" style="--i:1">
                     <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <input type="text" name="Name" placeholder="Your Name" aria-label="Your name" required>
+                        <input type="email" name="Email" placeholder="Your Email" aria-label="Your email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message" aria-label="Your message"></textarea>
                         <button type="submit" class="btn btn2">Submit</button>
                     </form>
                     <span id="msg" role="status" aria-live="polite"></span>
                 </div>
             </div>
         </div>
-        <div class="copyright">
-            <p>Copyright &copy; Chandu Priya Matavalam. Made with <i class="fas fa-heart"></i> by Chandu Priya</p>
-        </div>
-    </div>
+    </section>
+    </main>
+
+    <footer class="copyright">
+        <p>&copy; <span id="year">2026</span> Chandu Priya Matavalam. Made with <i class="fas fa-heart" aria-hidden="true"></i> by Chandu Priya</p>
+        <p class="footer-archive"><a href="archive/">Archive · past versions of this site</a></p>
+    </footer>
 
 
 
@@ -407,53 +446,47 @@
         document.querySelectorAll('#sidemenu a').forEach(function(link) {
             link.addEventListener('click', closemenu);
         });
-
-
-
-
     </script>
 
 
     <script>
-        const words = ["Neuromarketing", "Brain-Computer Interfaces", "Signal Processing", "Artificial Intelligence", "Data Science"];
-        let wordIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        const typedEl = document.getElementById("typed-text");
-
-        function typeEffect() {
-            const current = words[wordIndex];
-            if (isDeleting) {
-                typedEl.textContent = current.substring(0, charIndex--);
-                if (charIndex < 0) {
-                    isDeleting = false;
-                    wordIndex = (wordIndex + 1) % words.length;
-                    setTimeout(typeEffect, 400);
-                    return;
-                }
-                setTimeout(typeEffect, 40);
-            } else {
-                typedEl.textContent = current.substring(0, charIndex++);
-                if (charIndex > current.length) {
-                    isDeleting = true;
-                    setTimeout(typeEffect, 1800);
-                    return;
-                }
-                setTimeout(typeEffect, 80);
+        // reveal elements as they scroll into view (each card can stagger using --i)
+        (function () {
+            var items = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach(function (el) { el.classList.add('in'); });
+                return;
             }
-        }
-        typeEffect();
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+            items.forEach(function (el) { io.observe(el); });
+        })();
 
-        function revealOnScroll() {
-            document.querySelectorAll('.reveal').forEach(function(el) {
-                var top = el.getBoundingClientRect().top;
-                if (top < window.innerHeight - 100) {
-                    el.classList.add('active-reveal');
-                }
+        // navbar: stronger background once you scroll, and highlight the section you're in
+        (function () {
+            var nav = document.getElementById('navbar');
+            var links = document.querySelectorAll('#sidemenu a[href^="#"]');
+            var sections = Array.prototype.map.call(links, function (a) {
+                return document.querySelector(a.getAttribute('href'));
             });
-        }
-        window.addEventListener('scroll', revealOnScroll);
-        revealOnScroll();
+            function onScroll() {
+                nav.classList.toggle('scrolled', window.scrollY > 10);
+                var y = window.scrollY + window.innerHeight * 0.35;
+                var current = 0;
+                sections.forEach(function (s, i) { if (s && s.offsetTop <= y) current = i; });
+                links.forEach(function (a, i) { a.classList.toggle('current', i === current); });
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
+
+        document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 
     <script>
