@@ -879,6 +879,14 @@ form .btn2:disabled{
     opacity: 0.6;
     cursor: wait;
 }
+/* contact form spam trap: off-screen, never shown to visitors */
+.hp-field{
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
 #msg{
     color: #61b752;
     margin-top: 10px;

@@ -22,7 +22,7 @@
     <link rel="icon" type="image/png" href="images/favicon.png?v=2">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
     <!-- bump ?v= whenever styles.css changes, so browsers fetch the new file -->
-    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-21h">
+    <link rel="stylesheet" type="text/css" href="styles.css?v=2026-12-21i">
     <script>
         // apply the saved theme before the page draws (no dark flash for light-mode visitors)
         try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light-mode'); } catch (e) {}
@@ -390,6 +390,11 @@
                         <input type="text" name="Name" placeholder="Your Name" aria-label="Your name" required>
                         <input type="email" name="Email" placeholder="Your Email" aria-label="Your email" required>
                         <textarea name="Message" rows="6" placeholder="Your Message" aria-label="Your message"></textarea>
+                        <!-- Spam trap: hidden from people; bots that fill it in are ignored -->
+                        <div class="hp-field" aria-hidden="true">
+                            <label for="hp-website">Leave this field empty</label>
+                            <input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <button type="submit" class="btn btn2">Submit</button>
                     </form>
                     <span id="msg" role="status" aria-live="polite"></span>
@@ -502,6 +507,12 @@
 
         form.addEventListener('submit', e => {
             e.preventDefault()
+            if (form.elements['website'].value) {
+                // Spam trap was filled in: pretend it worked, send nothing.
+                showMsg("Message sent successfully!", false);
+                form.reset();
+                return;
+            }
             submitBtn.disabled = true;
             submitBtn.textContent = "Sending…";
             showMsg("", false);
